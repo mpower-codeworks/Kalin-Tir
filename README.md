@@ -19,4 +19,4 @@ companion - holding one's secrets or sending them to Oblivion.
 𝗈𝗇𝗅𝗒 𝖻𝗒 𝗂𝗍'𝗌 𝗈𝗐𝗇𝖾𝗋, 𝖺 𝖪𝖺𝗅𝗂𝗇 𝖳𝗂𝗋 𝖼𝖺𝗇 𝖻𝖾 𝖺 𝗆𝗈𝗌𝗍 𝗍𝗋𝗎𝗌𝗍-𝗐𝗈𝗋𝗍𝗁𝗒 
 𝖼𝗈𝗆𝗉𝖺𝗇𝗂𝗈𝗇 - 𝗁𝗈𝗅𝖽𝗂𝗇𝗀 𝗈𝗇𝖾'𝗌 𝗌𝖾𝖼𝗋𝖾𝗍𝗌 𝗈𝗋 𝗌𝖾𝗇𝖽𝗂𝗇𝗀 𝗍𝗁𝖾𝗆 𝗍𝗈 𝖮𝖻𝗅𝗂𝗏𝗂𝗈𝗇.
 
-<img src="images/working7.jpg" width="340" alt="working7">
+<img src="images/working7.png" width="340" alt="working7">
