@@ -1,2 +1,1 @@
-# Kalin-Tir
-Kalin Tir is a writable player journal for Daggerfall Unity.
+<img src="images/banner.png" width="120" alt="Banner">
