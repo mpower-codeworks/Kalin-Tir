@@ -1,5 +1,7 @@
 <img src="images/banner.png" width="140" alt="Banner">
 
+<img src="images/book_two.jpg" width="540" alt="Book Two">
+
 ```
 The Twelve Tharen of the Kalin-Tir
 By Kedal Mekdfik, Historian
