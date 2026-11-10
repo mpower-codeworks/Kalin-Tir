@@ -1,22 +1,35 @@
 <img src="images/banner.png" width="140" alt="Banner">
 
-<!--
-Kalin Tir is a writable player journal for Daggerfall Unity.
-It uses a Unity InputField as a sort of EDIT control, and
-and lays that on top of a .png stone background.
--->
-𝖪𝖺𝗅𝗂𝗇 𝖳𝗂𝗋 𝗂𝗌 𝖺 𝗐𝗋𝗂𝗍𝖺𝖻𝗅𝖾 𝗉𝗅𝖺𝗒𝖾𝗋 𝗃𝗈𝗎𝗋𝗇𝖺𝗅 𝖿𝗈𝗋 𝖣𝖺𝗀𝗀𝖾𝗋𝖿𝖺𝗅𝗅 𝖴𝗇𝗂𝗍𝗒.
-𝖨𝗍 𝗎𝗌𝖾𝗌 𝖺 𝖴𝗇𝗂𝗍𝗒 𝖨𝗇𝗉𝗎𝗍𝖥𝗂𝖾𝗅𝖽 𝖺𝗌 𝖺 𝗌𝗈𝗋𝗍 𝗈𝖿 𝖤𝖣𝖨𝖳 𝖼𝗈𝗇𝗍𝗋𝗈𝗅, 𝖺𝗇𝖽
-𝖺𝗇𝖽 𝗅𝖺𝗒𝗌 𝗍𝗁𝖺𝗍 𝗈𝗇 𝗍𝗈𝗉 𝗈𝖿 𝖺 .𝗉𝗇𝗀 𝗌𝗍𝗈𝗇𝖾 𝖻𝖺𝖼𝗄𝗀𝗋𝗈𝗎𝗇𝖽.
-<!--
-A Kalin Tir is a "Book Stone" of unknown origin, though
-rumoured to be from the forests of Valenwood. Readable 
-only by it's owner, a Kalin Tir can be a most trust-worthy 
-companion - holding one's secrets or sending them to Oblivion.
--->
-𝖠 𝖪𝖺𝗅𝗂𝗇 𝖳𝗂𝗋 𝗂𝗌 𝖺 "𝖡𝗈𝗈𝗄 𝖲𝗍𝗈𝗇𝖾" 𝗈𝖿 𝗎𝗇𝗄𝗇𝗈𝗐𝗇 𝗈𝗋𝗂𝗀𝗂𝗇, 𝗍𝗁𝗈𝗎𝗀𝗁
-𝗋𝗎𝗆𝗈𝗎𝗋𝖾𝖽 𝗍𝗈 𝖻𝖾 𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝖿𝗈𝗋𝖾𝗌𝗍𝗌 𝗈𝖿 𝖵𝖺𝗅𝖾𝗇𝗐𝗈𝗈𝖽. 𝖱𝖾𝖺𝖽𝖺𝖻𝗅𝖾 
-𝗈𝗇𝗅𝗒 𝖻𝗒 𝗂𝗍'𝗌 𝗈𝗐𝗇𝖾𝗋, 𝖺 𝖪𝖺𝗅𝗂𝗇 𝖳𝗂𝗋 𝖼𝖺𝗇 𝖻𝖾 𝖺 𝗆𝗈𝗌𝗍 𝗍𝗋𝗎𝗌𝗍-𝗐𝗈𝗋𝗍𝗁𝗒 
-𝖼𝗈𝗆𝗉𝖺𝗇𝗂𝗈𝗇 - 𝗁𝗈𝗅𝖽𝗂𝗇𝗀 𝗈𝗇𝖾'𝗌 𝗌𝖾𝖼𝗋𝖾𝗍𝗌 𝗈𝗋 𝗌𝖾𝗇𝖽𝗂𝗇𝗀 𝗍𝗁𝖾𝗆 𝗍𝗈 𝖮𝖻𝗅𝗂𝗏𝗂𝗈𝗇.
+The Twelve Tharen of the Kalin-Tir
+By Kedal Mekdfik, Historian
 
-<img src="images/working7.png" width="340" alt="working7">
+Kalinar   - The People of the Stone
+Tiran     - Give thoughts a visible form
+Kalin-Tir - People's thoughts made visible - a Book Stone 
+
+Kalin-Tir: A Book Stone of unknown, though certainly ancient age, rumored to have originated in Valenwood.
+
+Tharen: A blessing by a Fire Stone. A Tharen is the binder of thoughts to a Kalin-Tir. Most known Kalin-Tir have twelve blessings, with each representing one of the Fire Stones of the Awakening. Some may have less or more, though this is difficult to verify.
+
+Hrethn: A union of thoughts and physical matter. One may use the hrethn technique to access a Kalin-Tir and its Tharen within.
+
+Thaven: The absence or theft of speech. The curse of the Thaven weighs heavy upon the literature of the world. In all the lands, once a book is written and closed, or
+a letter written and folded, it is guarded by the jealous Thaven preventing it from ever being written to again.
+
+The Twelve Tharen of the Kalin-Tir are the binding force of thoughts to a physical form, defeating the Thaven and becoming companions of thought.
+
+It is this rare quality that makes Kalin-Tir so unlikely to be chanced upon. It is unimaginable that someone might find a Kalin-Tir just lying in a bleak barrow as you might find a book or personal letter with the exact instructions for the lock mechanism in the next room.
+
+Byndel-Rren's Journal
+---------------------
+They come from Valenwood, I'm told, the Kalin-Tir. Book Stones that hold only the writings of their owner... and appear blank to others.
+
+I recently met a traveller who claimed to have used a Kalin-Tir to make his way through the nearly endless dungeon of Th'len Vrehl. Upon his emergence, the traveller claims to have shown his notes to a local barkeep only to find that the pages appeared blank to the barkeep!
+
+There are whispers about the Kalin-Tir that I cannot believe, though in my later years I have come to learn that there are many strange things in the world.
+
+It is said by some in quiet circles that a Kalin Tir can remember the future. A wizard powerful enough to resurrect themselves to a time prior to their doom will find notes in the Kalin-Tir that haven't occurred yet!
+
+How frightening a test! To write the winning horses in a Kalin-Tir and then throw one's self off of a bridge to test a whisper of future knowledge.
+
+I can't say I wouldn't be tempted though...
