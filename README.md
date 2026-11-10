@@ -3,7 +3,7 @@
 ```
 The Twelve Tharen of the Kalin-Tir
 By Kedal Mekdfik, Historian
-
+-----------------------------------
 Kalinar   - The People of the Stone
 Tiran     - Give thoughts a visible form
 Kalin-Tir - People's thoughts made visible - a Book Stone 
