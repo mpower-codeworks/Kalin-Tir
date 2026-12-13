@@ -60,7 +60,6 @@ It is said by some in quiet circles that a Kalin Tir can remember
 the future. A wizard powerful enough to resurrect themselves to a
 time prior to their doom will find notes in the Kalin-Tir that
 haven't occurred yet!
--->
 
 How frightening a test! To write the winning horses in a Kalin-Tir
 and then throw one's self off of a bridge to test a whisper of future
@@ -68,3 +67,4 @@ knowledge.
 
 I can't say I wouldn't be tempted though...
 ```
+-->
